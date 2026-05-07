@@ -1,6 +1,6 @@
 #!/bin/sh
 
-echo "=== Zapret cron test started: $(date) ===" > /tmp/zapret-manager-cron.log
+echo "=== Zapret cron started: $(date) ===" > /tmp/zapret-manager-cron.log
 
 wget -O /tmp/Zapret-Manager.sh https://raw.githubusercontent.com/StressOzz/Zapret-Manager/main/Zapret-Manager.sh >>/tmp/zapret-manager-cron.log 2>&1
 
@@ -11,4 +11,4 @@ fi
 
 printf "9\n" | sh /tmp/Zapret-Manager.sh >>/tmp/zapret-manager-cron.log 2>&1
 
-echo "=== Zapret cron test finished: $(date) ===" >> /tmp/zapret-manager-cron.log
+echo "=== Zapret cron finished: $(date) ===" >> /tmp/zapret-manager-cron.log
